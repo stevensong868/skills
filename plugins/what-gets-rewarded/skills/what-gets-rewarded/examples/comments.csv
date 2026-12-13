@@ -1,0 +1,81 @@
+id,item,likes,text
+c1,Item A,11,I expected more from the trailer! Worth a watch on a slow evening!
+c2,Item A,23,I liked the soundtrack a lot! The middle section is boring! The camera work is lovely. Great performances all round. The pacing works.
+c3,Item A,48,"A solid, well made piece. The pacing works. It stays with you. Some scenes drag. I liked the soundtrack a lot."
+c4,Item A,15,I expected more from the trailer!
+c5,Item A,15,Some scenes drag! Not sure what the point was! LOVED IT
+c6,Item A,42,"The ending surprised me! I liked the soundtrack a lot! Some scenes drag. A solid, well made piece. Worth a watch on a slow evening. Great performances all round. It stays with you."
+c7,Item A,64,Not sure what the point was. Funny in places. Worth a watch on a slow evening. The camera work is lovely. It stays with you.
+c8,Item A,13,Some scenes drag! Great performances all round! I expected more from the trailer.
+c9,Item B,37,Worth a watch on a slow evening. The dialogue is sharp and clever. Funny in places. It felt a bit long. LOVED IT
+c10,Item B,37,Worth a watch on a slow evening. The second half is weaker than the first.
+c11,Item B,19,Worth a watch on a slow evening.
+c12,Item B,43,"The middle section is boring! I liked the soundtrack a lot! A solid, well made piece. It stays with you. It felt a bit long. Funny in places. I expected more from the trailer."
+c13,Item B,22,The middle section is boring! It felt a bit long! The dialogue is sharp and clever. Not sure what the point was. Worth a watch on a slow evening. The ending surprised me.
+c14,Item B,8,It stays with you!
+c15,Item B,16,I expected more from the trailer. Not sure what the point was.
+c16,Item B,33,The camera work is lovely. The middle section is boring. The second half is weaker than the first. Not sure what the point was.
+c17,Item C,14,Funny in places! The second half is weaker than the first! I liked the soundtrack a lot. The middle section is boring.
+c18,Item C,90,The ending surprised me. It felt a bit long. The middle section is boring. The pacing works. The second half is weaker than the first. Not sure what the point was. The camera work is lovely.
+c19,Item C,32,"I liked the soundtrack a lot. Funny in places. A solid, well made piece. I expected more from the trailer. Worth a watch on a slow evening. The camera work is lovely."
+c20,Item C,20,"I expected more from the trailer! The pacing works! Great performances all round. I liked the soundtrack a lot. A solid, well made piece. Funny in places."
+c21,Item C,25,It felt a bit long.
+c22,Item C,16,Not sure what the point was. LOVED IT
+c23,Item C,37,The dialogue is sharp and clever! Funny in places! I liked the soundtrack a lot.
+c24,Item C,22,It stays with you! It felt a bit long! I liked the soundtrack a lot. The second half is weaker than the first.
+c25,Item D,37,The pacing works. Great performances all round.
+c26,Item D,74,The pacing works. I expected more from the trailer. The camera work is lovely. It felt a bit long. Worth a watch on a slow evening.
+c27,Item D,50,The ending surprised me! It stays with you! I expected more from the trailer.
+c28,Item D,80,"Funny in places. Some scenes drag. I expected more from the trailer. A solid, well made piece. Great performances all round. The dialogue is sharp and clever."
+c29,Item D,67,It stays with you. The ending surprised me. The dialogue is sharp and clever. The pacing works. I expected more from the trailer.
+c30,Item D,69,The dialogue is sharp and clever. Funny in places. I expected more from the trailer. It stays with you. The ending surprised me.
+c31,Item D,88,It stays with you. Great performances all round.
+c32,Item D,98,"The pacing works! Funny in places! Worth a watch on a slow evening. The ending surprised me. A solid, well made piece."
+c33,Item E,106,Not sure what the point was. Funny in places. The second half is weaker than the first. It stays with you. Worth a watch on a slow evening. The ending surprised me. I liked the soundtrack a lot.
+c34,Item E,88,"The second half is weaker than the first. The dialogue is sharp and clever. It stays with you. A solid, well made piece. LOVED IT"
+c35,Item E,68,"It felt a bit long. Some scenes drag. A solid, well made piece. The middle section is boring."
+c36,Item E,136,It felt a bit long. The pacing works. The middle section is boring. I expected more from the trailer. The dialogue is sharp and clever.
+c37,Item E,57,"Not sure what the point was! A solid, well made piece! The middle section is boring. Great performances all round."
+c38,Item E,158,Worth a watch on a slow evening. It felt a bit long. The camera work is lovely. Not sure what the point was. The second half is weaker than the first. The pacing works. The ending surprised me.
+c39,Item E,91,"A solid, well made piece! It stays with you! The camera work is lovely. The second half is weaker than the first. The middle section is boring."
+c40,Item E,126,The ending surprised me. Some scenes drag. The pacing works. I expected more from the trailer. The second half is weaker than the first. The dialogue is sharp and clever. Worth a watch on a slow evening.
+c41,Item F,16,It stays with you! I expected more from the trailer! The middle section is boring. I liked the soundtrack a lot. The camera work is lovely.
+c42,Item F,29,The middle section is boring.
+c43,Item F,37,Worth a watch on a slow evening. Some scenes drag. The camera work is lovely. The middle section is boring.
+c44,Item F,33,It stays with you. The camera work is lovely. Great performances all round. The dialogue is sharp and clever. The middle section is boring.
+c45,Item F,17,"Not sure what the point was! A solid, well made piece! Funny in places. The second half is weaker than the first. It stays with you."
+c46,Item F,11,"A solid, well made piece! I liked the soundtrack a lot!"
+c47,Item F,40,"It felt a bit long. The dialogue is sharp and clever. Worth a watch on a slow evening. A solid, well made piece. The ending surprised me. The second half is weaker than the first. It stays with you."
+c48,Item F,24,I expected more from the trailer.
+c49,Item G,33,"A solid, well made piece. The camera work is lovely. Not sure what the point was. The ending surprised me. It stays with you. Great performances all round. LOVED IT"
+c50,Item G,19,The middle section is boring! Funny in places! The dialogue is sharp and clever.
+c51,Item G,34,The second half is weaker than the first! I liked the soundtrack a lot! I expected more from the trailer. Great performances all round. The middle section is boring.
+c52,Item G,20,The camera work is lovely! I expected more from the trailer!
+c53,Item G,23,The camera work is lovely. Not sure what the point was. The second half is weaker than the first. It stays with you. I expected more from the trailer. Some scenes drag. Funny in places. LOVED IT
+c54,Item G,30,The ending surprised me! Not sure what the point was! I liked the soundtrack a lot. It felt a bit long. The pacing works. Worth a watch on a slow evening.
+c55,Item G,17,The second half is weaker than the first. It felt a bit long.
+c56,Item G,34,"A solid, well made piece! The middle section is boring! It felt a bit long. Some scenes drag. The second half is weaker than the first."
+c57,Item H,85,I liked the soundtrack a lot. The second half is weaker than the first. Great performances all round.
+c58,Item H,57,Some scenes drag. Funny in places.
+c59,Item H,37,The camera work is lovely! LOVED IT
+c60,Item H,90,It stays with you. Great performances all round. LOVED IT
+c61,Item H,69,"It stays with you. The camera work is lovely. A solid, well made piece. Not sure what the point was."
+c62,Item H,77,Worth a watch on a slow evening. Great performances all round.
+c63,Item H,96,"The dialogue is sharp and clever! The pacing works! A solid, well made piece. The second half is weaker than the first."
+c64,Item H,115,The ending surprised me. The pacing works. I liked the soundtrack a lot. Worth a watch on a slow evening.
+c65,Item I,22,Some scenes drag. The pacing works.
+c66,Item I,41,The dialogue is sharp and clever. The ending surprised me. The camera work is lovely. LOVED IT
+c67,Item I,16,The dialogue is sharp and clever! The second half is weaker than the first!
+c68,Item I,17,Not sure what the point was! Great performances all round! The camera work is lovely. I expected more from the trailer. The pacing works.
+c69,Item I,59,I liked the soundtrack a lot. Not sure what the point was. The pacing works. It felt a bit long. I expected more from the trailer. LOVED IT
+c70,Item I,39,It felt a bit long. Worth a watch on a slow evening. The dialogue is sharp and clever. I expected more from the trailer. Some scenes drag. Not sure what the point was. The ending surprised me.
+c71,Item I,53,"It felt a bit long. The pacing works. A solid, well made piece. The dialogue is sharp and clever. The camera work is lovely."
+c72,Item I,29,"The pacing works. A solid, well made piece."
+c73,Item J,172,"Funny in places. I liked the soundtrack a lot. The pacing works. A solid, well made piece. The second half is weaker than the first. Worth a watch on a slow evening. LOVED IT"
+c74,Item J,54,I liked the soundtrack a lot. Worth a watch on a slow evening. The pacing works. The middle section is boring. The camera work is lovely.
+c75,Item J,74,"The second half is weaker than the first! The dialogue is sharp and clever! The camera work is lovely. A solid, well made piece. I liked the soundtrack a lot. Worth a watch on a slow evening. I expected more from the trailer."
+c76,Item J,26,The camera work is lovely!
+c77,Item J,67,"The middle section is boring. Funny in places. A solid, well made piece. Not sure what the point was. I liked the soundtrack a lot. It stays with you."
+c78,Item J,143,Not sure what the point was. I liked the soundtrack a lot. Some scenes drag. The second half is weaker than the first. The ending surprised me. It felt a bit long.
+c79,Item J,55,The pacing works! Funny in places!
+c80,Item J,114,Not sure what the point was! Worth a watch on a slow evening! Funny in places. It felt a bit long. The dialogue is sharp and clever. The camera work is lovely.

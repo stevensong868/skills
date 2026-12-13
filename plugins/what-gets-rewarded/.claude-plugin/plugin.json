@@ -1,0 +1,19 @@
+{
+  "name": "what-gets-rewarded",
+  "version": "0.1.0",
+  "description": "Rank texts within their item by engagement and report which text features go with ranking higher, as a table, a do / don't list, a chart and the limits.",
+  "author": {
+    "name": "Steven Song"
+  },
+  "license": "MIT",
+  "keywords": [
+    "engagement",
+    "platforms",
+    "reviews",
+    "comments",
+    "media studies"
+  ],
+  "skills": [
+    "./skills/what-gets-rewarded"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "stance",
+  "version": "0.1.0",
+  "description": "Score the stance of review texts sentence by sentence with readable word rules (negation, intensifiers, ambiguous feelings left out).",
+  "author": {
+    "name": "Steven Song"
+  },
+  "license": "MIT",
+  "keywords": [
+    "stance",
+    "sentiment",
+    "reviews",
+    "media studies"
+  ],
+  "skills": [
+    "./skills/stance"
+  ]
+}

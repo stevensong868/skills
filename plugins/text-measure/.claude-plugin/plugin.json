@@ -1,0 +1,18 @@
+{
+  "name": "text-measure",
+  "version": "0.1.0",
+  "description": "Build a rule-based text measure the careful way: definition first, hand labels, rules written blind, scored once, agreement reported honestly.",
+  "author": {
+    "name": "Steven Song"
+  },
+  "license": "MIT",
+  "keywords": [
+    "content analysis",
+    "annotation",
+    "inter-rater agreement",
+    "media studies"
+  ],
+  "skills": [
+    "./skills/text-measure"
+  ]
+}

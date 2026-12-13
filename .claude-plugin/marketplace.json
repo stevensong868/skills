@@ -1,0 +1,24 @@
+{
+  "name": "stevensong868-plugins",
+  "owner": {
+    "name": "Steven Song"
+  },
+  "description": "Three small tools for studying review and comment texts: build a text measure you can defend, score stance, and see what a platform's engagement rewards.",
+  "plugins": [
+    {
+      "name": "text-measure",
+      "source": "./plugins/text-measure",
+      "description": "Build a rule-based text measure the careful way: your definition first, hand labels, rules written blind, scored once, agreement reported as it is."
+    },
+    {
+      "name": "stance",
+      "source": "./plugins/stance",
+      "description": "Score the stance of review texts (for / against what is reviewed), sentence by sentence, with plain word rules you can read and change."
+    },
+    {
+      "name": "what-gets-rewarded",
+      "source": "./plugins/what-gets-rewarded",
+      "description": "Given texts grouped by item with an engagement count, rank each text within its item and report which features go with ranking higher, with the limits."
+    }
+  ]
+}
